@@ -5,7 +5,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'nav' });
   return {
-    title: t('book'),
+    title: t('booking'),
     description: 'Book your dental appointment online in just a few simple steps.',
   };
 }

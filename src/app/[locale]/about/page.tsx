@@ -1,13 +1,11 @@
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import { About } from '@/components/sections/About';
 import { Stats } from '@/components/sections/Stats';
 import { Team } from '@/components/sections/Team';
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'nav' });
+export function generateMetadata() {
   return {
-    title: t('about'),
+    title: 'About Us',
     description: 'Learn about our dental clinic, our team, and our commitment to your smile.',
   };
 }
@@ -15,7 +13,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function AboutPage({ params }: PageProps<'/[locale]/about'>) {
   const { locale } = await params;
   setRequestLocale(locale);
-
   return (
     <main>
       <About />

@@ -1,11 +1,9 @@
-import { getTranslations } from 'next-intl/server';
 import { DemoView } from './DemoView';
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'Demo' });
+export function generateMetadata() {
   return {
-    title: `Dental Clinic | ${t('title')}`,
+    title: 'Theme Demo',
+    description: 'Explore all 6 themes, 3 languages, and layout variants.',
   };
 }
 
