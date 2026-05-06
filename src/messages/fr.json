@@ -1,0 +1,317 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "team": "Notre Équipe",
+    "gallery": "Galerie",
+    "reviews": "Avis",
+    "faq": "FAQ",
+    "booking": "Prendre Rendez-vous",
+    "contact": "Contact",
+    "pricing": "Tarifs",
+    "blog": "Blog",
+    "demo": "Démo",
+    "docs": "Documentation",
+    "callNow": "Appeler Maintenant",
+    "whatsapp": "WhatsApp"
+  },
+  "demo": {
+    "banner": "Ceci est une démo ThemeForest — personnalisez les thèmes, langues et mises en page ci-dessous",
+    "tryThemes": "Essayer les Thèmes",
+    "tryLanguages": "Essayer les Langues",
+    "tryLayouts": "Essayer les Mises en Page",
+    "buyEnvato": "Acheter sur Envato",
+    "themes": "6 Thèmes",
+    "languages": "3 Langues",
+    "layouts": "4 Variantes de Mise en Page",
+    "chooseTheme": "Choisir un Thème",
+    "chooseLanguage": "Choisir une Langue",
+    "chooseLayout": "Choisir une Mise en Page",
+    "chooseClinic": "Choisir un Style de Clinique",
+    "lightMode": "Mode Clair",
+    "darkMode": "Mode Sombre"
+  },
+  "themes": {
+    "prestige": { "name": "Prestige", "desc": "Tons marine et or élégants pour une image premium et digne de confiance" },
+    "fresh": { "name": "Fresh", "desc": "Bleu sarcelle brillant et blancs épurés — moderne, accessible et dynamique" },
+    "trust": { "name": "Trust", "desc": "Accents bleu profond avec gris neutres qui inspirent confiance et sérénité" },
+    "warm": { "name": "Warm", "desc": "Tons ambre doux et crème pour une atmosphère conviviale et accueillante" },
+    "bold": { "name": "Bold", "desc": "Émeraude et anthracite à fort contraste pour un look saisissant et contemporain" },
+    "minimal": { "name": "Minimal", "desc": "Blanc pur avec de subtils accents gris — net, clinique et précis" }
+  },
+  "layouts": {
+    "hero": { "split": "Écran Divisé", "centered": "Centré", "minimal": "Minimal" },
+    "services": { "grid": "Grille de Cartes", "alternating": "Lignes Alternées", "tabbed": "Catégories à Onglets" },
+    "about": { "twocol": "Deux Colonnes", "timeline": "Chronologie", "video": "Fond Vidéo" },
+    "team": { "cards": "Cartes de Profil", "carousel": "Carrousel", "detailed": "Biographie Détaillée" }
+  },
+  "home": {
+    "hero": {
+      "badge": "Soins Dentaires de Confiance Depuis 2005",
+      "headline": "Votre Sourire Mérite",
+      "headlineAccent": "Des Soins d'Excellence",
+      "subheadline": "Des traitements dentaires premium réalisés avec précision, compassion et les dernières technologies — parce que votre confiance commence par un sourire en bonne santé.",
+      "ctaBook": "Prendre Rendez-vous",
+      "ctaWhatsapp": "Écrire sur WhatsApp",
+      "scrollCta": "Découvrir Nos Services",
+      "statsRating": "Note Google",
+      "statsReviews": "Avis Patients",
+      "statsYears": "Années d'Expérience",
+      "statsPatients": "Patients Satisfaits"
+    },
+    "services": {
+      "label": "Ce Que Nous Proposons",
+      "heading": "Des Services Dentaires",
+      "headingAccent": "Complets",
+      "subheading": "Des bilans de routine aux procédures cosmétiques avancées, nous offrons des soins bucco-dentaires complets adaptés à vos besoins individuels.",
+      "viewAll": "Voir Tous les Services"
+    },
+    "about": {
+      "label": "Qui Sommes-Nous",
+      "heading": "L'Excellence en",
+      "headingAccent": "Médecine Dentaire",
+      "subheading": "Notre clinique allie des décennies d'expertise clinique aux technologies de pointe pour offrir des résultats remarquables et une expérience patient confortable."
+    },
+    "team": {
+      "label": "Rencontrez les Experts",
+      "heading": "Notre Équipe",
+      "headingAccent": "Dentaire Qualifiée",
+      "subheading": "Des spécialistes certifiés animés d'un engagement commun envers l'excellence, la formation continue et des soins patients empreints de compassion."
+    },
+    "reviews": {
+      "label": "Témoignages Patients",
+      "heading": "Ce Que Disent",
+      "headingAccent": "Nos Patients",
+      "subheading": "Des expériences authentiques de vrais patients — découvrez pourquoi des milliers de familles nous confient leurs soins dentaires.",
+      "viewAll": "Lire Tous les Avis",
+      "googleRating": "Noté 4,9 sur Google",
+      "seeAllReviews": "Voir Tous les Avis Google"
+    },
+    "booking": {
+      "label": "Prêt à Commencer ?",
+      "heading": "Réservez Votre",
+      "headingAccent": "Rendez-vous",
+      "subheading": "Planifiez votre visite en quelques minutes. Choisissez votre médecin, votre service et votre horaire — nous confirmons sous 24 heures."
+    },
+    "advantages": {
+      "label": "Pourquoi Nous Choisir",
+      "heading": "Les Avantages de Notre Clinique",
+      "items": [
+        "Technologie numérique de radiographie et d'imagerie 3D de pointe",
+        "Traitements sans douleur grâce aux dernières techniques d'anesthésie",
+        "Plans de paiement flexibles et partenariats avec les assurances",
+        "Personnel multilingue pour servir notre communauté diverse",
+        "Protocoles de stérilisation dépassant les normes internationales",
+        "Rendez-vous d'urgence disponibles sous 24 heures"
+      ]
+    }
+  },
+  "services": {
+    "pageTitle": "Nos Services Dentaires",
+    "pageDesc": "Découvrez notre gamme complète de traitements dentaires — des soins préventifs aux procédures cosmétiques et restauratrices avancées.",
+    "filterAll": "Tous les Services",
+    "filterCategory": "Filtrer par Catégorie",
+    "duration": "Durée",
+    "price": "Prix à Partir de",
+    "bookService": "Réserver ce Service",
+    "learnMore": "En Savoir Plus",
+    "categories": {
+      "preventive": "Soins Préventifs",
+      "cosmetic": "Dentisterie Esthétique",
+      "restorative": "Restauration",
+      "orthodontics": "Orthodontie",
+      "surgery": "Chirurgie Orale",
+      "pediatric": "Dentisterie Pédiatrique"
+    }
+  },
+  "team": {
+    "pageTitle": "Rencontrez Notre Équipe Dentaire",
+    "pageDesc": "Faites connaissance avec les spécialistes expérimentés dévoués à votre santé bucco-dentaire et à votre beau sourire.",
+    "specialty": "Spécialité",
+    "languages": "Langues Parlées",
+    "experience": "Années d'Expérience",
+    "bookWith": "Réserver avec ce Médecin",
+    "viewProfile": "Voir le Profil Complet"
+  },
+  "gallery": {
+    "pageTitle": "Galerie Avant & Après",
+    "pageDesc": "Découvrez les transformations vécues par nos patients — de vrais résultats obtenus par notre équipe dentaire experte.",
+    "before": "Avant",
+    "after": "Après",
+    "filterAll": "Tous les Cas",
+    "viewCase": "Voir les Détails du Cas"
+  },
+  "reviews": {
+    "pageTitle": "Avis des Patients",
+    "pageDesc": "Lisez les avis authentiques de nos patients. Leur satisfaction est notre plus grande réussite.",
+    "source": "Source",
+    "verified": "Patient Vérifié",
+    "writeReview": "Laisser un Avis"
+  },
+  "faq": {
+    "pageTitle": "Questions Fréquemment Posées",
+    "pageDesc": "Trouvez des réponses aux questions les plus courantes sur nos services, rendez-vous et soins dentaires.",
+    "searchPlaceholder": "Rechercher votre question...",
+    "noResults": "Aucun résultat trouvé. Essayez un autre mot-clé ou contactez-nous directement.",
+    "categories": {
+      "general": "Général",
+      "treatments": "Traitements",
+      "pricing": "Tarifs et Assurances",
+      "appointments": "Rendez-vous"
+    }
+  },
+  "booking": {
+    "pageTitle": "Prendre un Rendez-vous",
+    "pageDesc": "Planifiez votre rendez-vous dentaire en quelques étapes simples. Nous confirmerons votre réservation rapidement.",
+    "step1": "Choisir un Service",
+    "step2": "Sélectionner un Médecin",
+    "step3": "Choisir Date et Heure",
+    "step4": "Vos Coordonnées",
+    "selectService": "Sélectionner un Service",
+    "selectDoctor": "Sélectionner un Médecin",
+    "selectDate": "Choisir une Date",
+    "selectTime": "Choisir un Créneau Horaire",
+    "yourName": "Votre Nom Complet",
+    "yourPhone": "Numéro de Téléphone",
+    "yourEmail": "Adresse Email",
+    "notes": "Notes Supplémentaires",
+    "notesPlaceholder": "Toute préoccupation ou question particulière pour le médecin...",
+    "confirm": "Confirmer le Rendez-vous",
+    "back": "Retour",
+    "next": "Étape Suivante",
+    "submit": "Soumettre la Réservation",
+    "successTitle": "Rendez-vous Confirmé !",
+    "successMessage": "Merci ! Votre rendez-vous a bien été reçu. Nous vous enverrons une confirmation par email et téléphone dans les 24 heures.",
+    "whatsappConfirm": "Confirmer via WhatsApp"
+  },
+  "contact": {
+    "pageTitle": "Nous Contacter",
+    "pageDesc": "Nous sommes là pour vous aider. Contactez-nous par téléphone, email ou venez nous rendre visite à la clinique.",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "Email",
+    "hours": "Horaires d'Ouverture",
+    "fridayClosed": "Vendredi : Fermé",
+    "directions": "Obtenir l'Itinéraire",
+    "formName": "Votre Nom",
+    "formEmail": "Votre Email",
+    "formPhone": "Votre Numéro de Téléphone",
+    "formMessage": "Votre Message",
+    "formSubmit": "Envoyer le Message",
+    "formSuccess": "Votre message a bien été envoyé ! Nous vous répondrons dans un délai d'un jour ouvrable."
+  },
+  "pricing": {
+    "pageTitle": "Tarifs Transparents",
+    "pageDesc": "Des tarifs clairs et honnêtes sans frais cachés. Nous croyons que tout le monde mérite des soins dentaires de qualité.",
+    "from": "À partir de",
+    "perSession": "par séance",
+    "includes": "Comprend",
+    "estimate": "Obtenir une Estimation",
+    "calculator": {
+      "title": "Calculateur de Coût de Traitement",
+      "selectService": "Sélectionner un Service",
+      "selectComplexity": "Sélectionner la Complexité",
+      "selectInsurance": "Couverture d'Assurance",
+      "estimate": "Coût Estimé",
+      "complexity": { "simple": "Simple", "moderate": "Modéré", "complex": "Complexe" },
+      "insurance": { "none": "Sans Assurance", "partial": "Couverture Partielle", "full": "Couverture Complète" },
+      "bookConsultation": "Réserver une Consultation Gratuite"
+    }
+  },
+  "blog": {
+    "pageTitle": "Blog Santé Dentaire",
+    "pageDesc": "Conseils, guides et dernières actualités en santé dentaire — rédigés par notre équipe d'experts pour votre bénéfice.",
+    "readMore": "Lire l'Article",
+    "readTime": "min de lecture",
+    "categories": {
+      "tips": "Conseils de Santé Bucco-dentaire",
+      "treatments": "Traitements",
+      "news": "Actualités de la Clinique",
+      "guides": "Guides pour Patients"
+    }
+  },
+  "footer": {
+    "tagline": "Prendre soin de votre sourire avec expertise, compassion et les dernières technologies dentaires.",
+    "navigation": "Navigation",
+    "ourServices": "Nos Services",
+    "contactInfo": "Informations de Contact",
+    "followUs": "Suivez-nous",
+    "rights": "Tous droits réservés.",
+    "madeWith": "Créé avec passion pour l'excellence dentaire",
+    "viewOnMaps": "Voir sur Google Maps",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions d'Utilisation"
+  },
+  "common": {
+    "bookAppointment": "Prendre Rendez-vous",
+    "learnMore": "En Savoir Plus",
+    "viewAll": "Voir Tout",
+    "close": "Fermer",
+    "open": "Ouvert",
+    "search": "Rechercher",
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite. Veuillez réessayer.",
+    "success": "Succès !",
+    "required": "Obligatoire",
+    "optional": "Optionnel",
+    "back": "Retour",
+    "next": "Suivant",
+    "submit": "Soumettre",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "years": "Ans",
+    "patients": "Patients",
+    "rating": "Note",
+    "reviews": "Avis",
+    "monday": "Lundi",
+    "tuesday": "Mardi",
+    "wednesday": "Mercredi",
+    "thursday": "Jeudi",
+    "friday": "Vendredi",
+    "saturday": "Samedi",
+    "sunday": "Dimanche",
+    "january": "Janvier",
+    "february": "Février",
+    "march": "Mars",
+    "april": "Avril",
+    "may": "Mai",
+    "june": "Juin",
+    "july": "Juillet",
+    "august": "Août",
+    "september": "Septembre",
+    "october": "Octobre",
+    "november": "Novembre",
+    "december": "Décembre"
+  },
+  "404": {
+    "title": "Page Introuvable",
+    "message": "La page que vous recherchez n'existe pas ou a été déplacée. Laissez-nous vous ramener en lieu sûr.",
+    "goHome": "Retourner à l'Accueil"
+  },
+  "cookie": {
+    "title": "Nous Respectons Votre Vie Privée",
+    "message": "Nous utilisons des cookies pour améliorer votre expérience de navigation, analyser le trafic du site et fournir un contenu personnalisé. En continuant, vous acceptez notre politique de cookies.",
+    "accept": "Tout Accepter",
+    "decline": "Refuser",
+    "learnMore": "En Savoir Plus"
+  },
+  "newsletter": {
+    "title": "Restez Informé",
+    "message": "Abonnez-vous à notre newsletter pour des conseils de santé dentaire, des actualités de la clinique et des offres exclusives.",
+    "placeholder": "Entrez votre adresse email",
+    "subscribe": "S'abonner",
+    "success": "Merci pour votre abonnement ! Vérifiez votre boîte de réception pour un message de bienvenue.",
+    "privacy": "Nous respectons votre vie privée. Désabonnez-vous à tout moment."
+  },
+  "accessibility": {
+    "skipToContent": "Aller au contenu principal",
+    "openMenu": "Ouvrir le menu de navigation",
+    "closeMenu": "Fermer le menu de navigation",
+    "toggleTheme": "Changer le thème de couleur",
+    "toggleDark": "Passer en mode sombre",
+    "nextSlide": "Diapositive suivante",
+    "prevSlide": "Diapositive précédente",
+    "openImage": "Ouvrir l'image en plein écran",
+    "closeImage": "Fermer l'image"
+  }
+}

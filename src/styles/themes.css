@@ -1,0 +1,292 @@
+/* ============================================================
+   Dental Clinic — Theme System
+   Tailwind CSS v4 custom CSS with @theme inline + CSS variables
+   6 themes defined as data attributes on :root / [data-theme="X"]
+   ============================================================ */
+
+@import "tailwindcss";
+
+/* ── Global smooth transitions (exclude motion-sensitive elements) ── */
+*:not([data-no-motion]):not([data-no-motion] *),
+*:not([data-no-motion])::before,
+*:not([data-no-motion])::after {
+  transition:
+    background-color 400ms ease,
+    border-color 400ms ease,
+    color 200ms ease;
+}
+
+/* ============================================================
+   PRESTIGE
+   Navy bg · Teal primary · Gold accent · Ivory surface
+   Cormorant Garamond / DM Sans · Sharp radius
+   ============================================================ */
+:root,
+[data-theme="prestige"] {
+  --theme-bg:             #0D1B2A;
+  --theme-surface:        #F8F5F0;
+  --theme-surface-raised: #FFFFFF;
+  --theme-border:         #D4C9B8;
+  --theme-primary:        #1A6B72;
+  --theme-primary-hover:  #145A60;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #C8A96E;
+  --theme-accent-fg:      #0D1B2A;
+  --theme-text:           #0D1B2A;
+  --theme-text-muted:     #4A5568;
+  --theme-text-subtle:    #718096;
+  --theme-radius:         0.25rem;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.12), 0 1px 2px -1px rgb(0 0 0 / 0.08);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.12), 0 2px 4px -2px rgb(0 0 0 / 0.08);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.14), 0 4px 6px -4px rgb(0 0 0 / 0.08);
+  --theme-font-heading:   'Cormorant Garamond', Georgia, serif;
+  --theme-font-body:      'DM Sans', system-ui, sans-serif;
+  --theme-motion-duration: 600ms;
+  --theme-motion-ease:    cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="prestige"][data-dark="true"] {
+  --theme-bg:             #060D14;
+  --theme-surface:        #0D1B2A;
+  --theme-surface-raised: #122536;
+  --theme-border:         #1E3548;
+  --theme-text:           #F8F5F0;
+  --theme-text-muted:     #A0AEC0;
+  --theme-text-subtle:    #718096;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+
+/* ============================================================
+   FRESH
+   Mint primary · Coral accent · Cream surface · Sky bg
+   Nunito / Inter · Large radius
+   ============================================================ */
+[data-theme="fresh"] {
+  --theme-bg:             #E8F8F7;
+  --theme-surface:        #FFFAF0;
+  --theme-surface-raised: #FFFFFF;
+  --theme-border:         #B2DFDB;
+  --theme-primary:        #00B4A6;
+  --theme-primary-hover:  #009E91;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #FF6B6B;
+  --theme-accent-fg:      #FFFFFF;
+  --theme-text:           #1A3330;
+  --theme-text-muted:     #4A7A76;
+  --theme-text-subtle:    #7AADAA;
+  --theme-radius:         1.5rem;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 180 166 / 0.15), 0 1px 2px -1px rgb(0 180 166 / 0.1);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 180 166 / 0.15), 0 2px 4px -2px rgb(0 180 166 / 0.1);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 180 166 / 0.2), 0 4px 6px -4px rgb(0 180 166 / 0.1);
+  --theme-font-heading:   'Nunito', 'Rounded Mplus 1c', system-ui, sans-serif;
+  --theme-font-body:      'Inter', system-ui, sans-serif;
+  --theme-motion-duration: 350ms;
+  --theme-motion-ease:    cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+[data-theme="fresh"][data-dark="true"] {
+  --theme-bg:             #0A1F1E;
+  --theme-surface:        #112221;
+  --theme-surface-raised: #183330;
+  --theme-border:         #1E4A47;
+  --theme-text:           #E8F8F7;
+  --theme-text-muted:     #7ADBD6;
+  --theme-text-subtle:    #4A9E99;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+
+/* ============================================================
+   TRUST
+   Deep-blue primary · Sky-blue accent · White surface · Slate bg
+   Merriweather / Open Sans · Medium radius
+   ============================================================ */
+[data-theme="trust"] {
+  --theme-bg:             #F0F4FA;
+  --theme-surface:        #FFFFFF;
+  --theme-surface-raised: #FFFFFF;
+  --theme-border:         #CBD5E0;
+  --theme-primary:        #1E3A5F;
+  --theme-primary-hover:  #162D4A;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #4A90D9;
+  --theme-accent-fg:      #FFFFFF;
+  --theme-text:           #1A202C;
+  --theme-text-muted:     #4A5568;
+  --theme-text-subtle:    #718096;
+  --theme-radius:         0.5rem;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(30 58 95 / 0.1), 0 1px 2px -1px rgb(30 58 95 / 0.06);
+  --theme-shadow-md:      0 4px 6px -1px rgb(30 58 95 / 0.1), 0 2px 4px -2px rgb(30 58 95 / 0.06);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(30 58 95 / 0.12), 0 4px 6px -4px rgb(30 58 95 / 0.06);
+  --theme-font-heading:   'Merriweather', Georgia, serif;
+  --theme-font-body:      'Open Sans', system-ui, sans-serif;
+  --theme-motion-duration: 300ms;
+  --theme-motion-ease:    cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="trust"][data-dark="true"] {
+  --theme-bg:             #0A1628;
+  --theme-surface:        #0F1E38;
+  --theme-surface-raised: #152748;
+  --theme-border:         #1E3A5F;
+  --theme-text:           #EDF2F7;
+  --theme-text-muted:     #A0AEC0;
+  --theme-text-subtle:    #718096;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+
+/* ============================================================
+   WARM
+   Terracotta primary · Sage accent · Cream surface · Light-cream bg
+   Playfair Display / Lato · Organic radius
+   ============================================================ */
+[data-theme="warm"] {
+  --theme-bg:             #FBF0E4;
+  --theme-surface:        #FDF6EC;
+  --theme-surface-raised: #FFFFFF;
+  --theme-border:         #E8D5BC;
+  --theme-primary:        #D4845A;
+  --theme-primary-hover:  #BF7149;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #7A9E7E;
+  --theme-accent-fg:      #FFFFFF;
+  --theme-text:           #2D1F14;
+  --theme-text-muted:     #6B4F3A;
+  --theme-text-subtle:    #A08060;
+  --theme-radius:         1rem;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(212 132 90 / 0.15), 0 1px 2px -1px rgb(212 132 90 / 0.1);
+  --theme-shadow-md:      0 4px 6px -1px rgb(212 132 90 / 0.15), 0 2px 4px -2px rgb(212 132 90 / 0.1);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(212 132 90 / 0.2), 0 4px 6px -4px rgb(212 132 90 / 0.1);
+  --theme-font-heading:   'Playfair Display', Georgia, serif;
+  --theme-font-body:      'Lato', system-ui, sans-serif;
+  --theme-motion-duration: 400ms;
+  --theme-motion-ease:    cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="warm"][data-dark="true"] {
+  --theme-bg:             #1A0F08;
+  --theme-surface:        #241508;
+  --theme-surface-raised: #2E1C0E;
+  --theme-border:         #4A2E1A;
+  --theme-text:           #FDF6EC;
+  --theme-text-muted:     #C8A880;
+  --theme-text-subtle:    #8A6845;
+  --theme-shadow-sm:      0 1px 3px 0 rgb(0 0 0 / 0.4), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+  --theme-shadow-md:      0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+  --theme-shadow-lg:      0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+}
+
+/* ============================================================
+   BOLD
+   Electric-blue primary · Yellow accent · Black bg · Dark surface
+   Space Grotesk / Inter · Brutalist radius (0)
+   ============================================================ */
+[data-theme="bold"] {
+  --theme-bg:             #0A0A0A;
+  --theme-surface:        #141414;
+  --theme-surface-raised: #1E1E1E;
+  --theme-border:         #2A2A2A;
+  --theme-primary:        #0066FF;
+  --theme-primary-hover:  #0052CC;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #FFD60A;
+  --theme-accent-fg:      #0A0A0A;
+  --theme-text:           #F5F5F5;
+  --theme-text-muted:     #AAAAAA;
+  --theme-text-subtle:    #666666;
+  --theme-radius:         0rem;
+  --theme-shadow-sm:      4px 4px 0px 0px rgb(0 102 255 / 0.8);
+  --theme-shadow-md:      6px 6px 0px 0px rgb(0 102 255 / 0.8);
+  --theme-shadow-lg:      8px 8px 0px 0px rgb(0 102 255 / 0.8);
+  --theme-font-heading:   'Space Grotesk', system-ui, sans-serif;
+  --theme-font-body:      'Inter', system-ui, sans-serif;
+  --theme-motion-duration: 200ms;
+  --theme-motion-ease:    cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+[data-theme="bold"][data-dark="true"] {
+  /* Bold is already dark-first; deeper darks for explicit dark mode */
+  --theme-bg:             #000000;
+  --theme-surface:        #0A0A0A;
+  --theme-surface-raised: #111111;
+  --theme-border:         #1E1E1E;
+  --theme-text:           #FFFFFF;
+  --theme-text-muted:     #CCCCCC;
+  --theme-text-subtle:    #888888;
+}
+
+/* ============================================================
+   MINIMAL
+   Black primary · Mid-gray accent · Off-white bg · White surface
+   Inter heading+body · Hairline radius
+   ============================================================ */
+[data-theme="minimal"] {
+  --theme-bg:             #FAFAFA;
+  --theme-surface:        #FFFFFF;
+  --theme-surface-raised: #FFFFFF;
+  --theme-border:         #E5E5E5;
+  --theme-primary:        #1A1A1A;
+  --theme-primary-hover:  #000000;
+  --theme-primary-fg:     #FFFFFF;
+  --theme-accent:         #888888;
+  --theme-accent-fg:      #FFFFFF;
+  --theme-text:           #1A1A1A;
+  --theme-text-muted:     #555555;
+  --theme-text-subtle:    #888888;
+  --theme-radius:         0.125rem;
+  --theme-shadow-sm:      0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --theme-shadow-md:      0 2px 4px 0 rgb(0 0 0 / 0.07), 0 1px 2px -1px rgb(0 0 0 / 0.05);
+  --theme-shadow-lg:      0 4px 8px 0 rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --theme-font-heading:   'Inter', system-ui, sans-serif;
+  --theme-font-body:      'Inter', system-ui, sans-serif;
+  --theme-motion-duration: 250ms;
+  --theme-motion-ease:    cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="minimal"][data-dark="true"] {
+  --theme-bg:             #111111;
+  --theme-surface:        #1A1A1A;
+  --theme-surface-raised: #222222;
+  --theme-border:         #333333;
+  --theme-primary:        #F5F5F5;
+  --theme-primary-hover:  #FFFFFF;
+  --theme-primary-fg:     #1A1A1A;
+  --theme-accent:         #AAAAAA;
+  --theme-accent-fg:      #1A1A1A;
+  --theme-text:           #F5F5F5;
+  --theme-text-muted:     #AAAAAA;
+  --theme-text-subtle:    #666666;
+  --theme-shadow-sm:      0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --theme-shadow-md:      0 2px 4px 0 rgb(0 0 0 / 0.35), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+  --theme-shadow-lg:      0 4px 8px 0 rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+}
+
+/* ── Tailwind v4 theme token integration ── */
+@theme inline {
+  --color-bg:             var(--theme-bg);
+  --color-surface:        var(--theme-surface);
+  --color-surface-raised: var(--theme-surface-raised);
+  --color-border:         var(--theme-border);
+  --color-primary:        var(--theme-primary);
+  --color-primary-hover:  var(--theme-primary-hover);
+  --color-primary-fg:     var(--theme-primary-fg);
+  --color-accent:         var(--theme-accent);
+  --color-accent-fg:      var(--theme-accent-fg);
+  --color-text:           var(--theme-text);
+  --color-text-muted:     var(--theme-text-muted);
+  --color-text-subtle:    var(--theme-text-subtle);
+
+  --radius:               var(--theme-radius);
+
+  --shadow-sm:            var(--theme-shadow-sm);
+  --shadow-md:            var(--theme-shadow-md);
+  --shadow-lg:            var(--theme-shadow-lg);
+
+  --font-heading:         var(--theme-font-heading);
+  --font-body:            var(--theme-font-body);
+}

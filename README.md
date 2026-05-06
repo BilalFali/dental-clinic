@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DentalCare Pro — Premium Multi-Theme Dental Template
 
-## Getting Started
+A production-ready Next.js 16 dental clinic website template with **6 themes**, **3 languages** (EN/FR/AR + RTL), **4 demo clinic profiles**, and a full ThemeForest-quality feature set.
 
-First, run the development server:
+## Features
+
+- **6 Themes** — Dently, Smile, Prestige, Familia, Apex, Nordic
+- **3 Languages** — English, French, Arabic (full RTL support)
+- **4 Demo Clinics** — Paris (EUR), London (GBP), Algiers (DZD), Toronto (CAD)
+- **Multi-step Booking** — 4-step animated appointment form → WhatsApp submit
+- **Before/After Gallery** — Per-card toggle + lightbox with navigation
+- **FAQ with Search** — Fuse.js fuzzy search with accordion animations
+- **Dark Mode** — Full dark theme across all 6 color themes
+- **SEO Ready** — sitemap.xml, robots.txt, per-page metadata
+- **Zero backend** — All forms submit via WhatsApp deep links
+
+## Pages
+
+| Route | Description |
+|-------|-------------|
+| `/[locale]` | Home (Hero, Stats, Services, About, Team, Reviews, Booking, FAQ, Newsletter) |
+| `/[locale]/services` | Services grid/list |
+| `/[locale]/about` | About + Stats + Team |
+| `/[locale]/team` | Doctor profiles |
+| `/[locale]/gallery` | Before/After gallery + lightbox |
+| `/[locale]/reviews` | Patient reviews |
+| `/[locale]/faq` | FAQ with fuzzy search |
+| `/[locale]/booking` | Full 4-step booking form |
+| `/[locale]/contact` | Contact form + map |
+| `/[locale]/pricing` | Service pricing by category |
+| `/[locale]/blog` | Blog with category filter |
+| `/[locale]/demo` | Theme/language/layout playground |
+
+## Quick Start
 
 ```bash
+# 1. Clone and install
+git clone <repo-url>
+cd dental-clinic
+npm install
+
+# 2. Configure environment
+cp .env.local.example .env.local
+# Edit .env.local with your site URL and clinic settings
+
+# 3. Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) — it auto-redirects to `/en`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Customization
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Switch Theme
+The active theme is stored in `localStorage` under `dental-theme`. Available values:
+`dently` | `smile` | `prestige` | `familia` | `apex` | `nordic`
 
-## Learn More
+### Configure Your Clinic
+Edit `src/lib/demo-data/clinics.ts` — update name, address, phone, WhatsApp number, doctors, services, and reviews.
 
-To learn more about Next.js, take a look at the following resources:
+### Add a Language
+1. Add the locale to `src/i18n/routing.ts`
+2. Create `src/messages/<locale>.json` (copy `en.json` as a starting point)
+3. Update `src/app/[locale]/layout.tsx` to set `dir="rtl"` for RTL languages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Disable Demo Bar
+Set `NEXT_PUBLIC_DEMO_MODE=false` in `.env.local`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tech Stack
 
-## Deploy on Vercel
+- **Next.js 16.2** (App Router)
+- **next-intl 4.x** (i18n + routing)
+- **Tailwind CSS v4**
+- **Framer Motion** (animations)
+- **Fuse.js** (FAQ search)
+- **next-themes** (dark mode)
+- **lucide-react** (icons)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deploy to Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/BILALFALI/dental-clinic)
+
+Set `NEXT_PUBLIC_SITE_URL` to your Vercel deployment URL in the Vercel project settings.
+
+## License
+
+Extended License — for use in client projects and ThemeForest distribution.
